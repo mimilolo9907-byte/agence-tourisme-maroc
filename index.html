@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amuddu Moroccan Wonders | Votre Périple Magique</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">AMUDDU</div>
+            <ul>
+                <li><a href="#circuit">Circuit</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#contact">Réserver</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>Amuddu Moroccan Wonders</h1>
+            <p>Le voyage où chaque chemin mène à une merveille.</p>
+            <a href="#circuit" class="btn">Découvrir le Circuit</a>
+        </div>
+    </header>
+
+    <section id="circuit" class="itinerary-section">
+        <h2 class="section-title">Notre Circuit : 7 Jours, 7 Merveilles</h2>
+        
+        <div class="timeline">
+            <div class="day-card">
+                <div class="day-number">J1</div>
+                <h3>Fès</h3>
+                <p>Immersion dans la médina millénaire et visite des tanneries traditionnelles.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J2</div>
+                <h3>Meknès</h3>
+                <p>Découverte de la cité impériale et des ruines romaines de Volubilis.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J3</div>
+                <h3>Rabat</h3>
+                <p>Flânerie dans la Kasbah des Oudayas et visite de la Tour Hassan.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J4</div>
+                <h3>Casablanca</h3>
+                <p>Modernité et tradition avec la visite de la majestueuse Mosquée Hassan II.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J5</div>
+                <h3>Marrakech</h3>
+                <p>L'effervescence de Jemaa el-Fna et la quiétude du Jardin Majorelle.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J6</div>
+                <h3>Essaouira</h3>
+                <p>Brise marine, port de pêche historique et artisanat du bois de thuya.</p>
+            </div>
+
+            <div class="day-card">
+                <div class="day-number">J7</div>
+                <h3>Taghazout</h3>
+                <p>Détente totale sur la côte atlantique, paradis du surf et coucher de soleil.</p>
+            </div>
+        </div>
+    </section>
+    <section id="booking" class="booking-section">
+    <div class="booking-container">
+        <div class="booking-header">
+            <h2>Réserver le Circuit Grand Tour</h2>
+            <p>Fès → Meknès → Rabat → Casa → Marrakech → Essaouira → Taghazout</p>
+        </div>
+        
+        <form class="booking-form">
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Nom complet</label>
+                    <input type="text" placeholder="Ex: Ahmed Alami" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="votre@email.com" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Numéro de téléphone</label>
+                    <input type="tel" placeholder="+212 600 000 000" required>
+                </div>
+                <div class="input-group">
+                    <label>Nombre de voyageurs</label>
+                    <input type="number" min="1" value="1" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Date de départ souhaitée</label>
+                    <input type="date" required>
+                </div>
+                <div class="input-group">
+                    <label>Type d'hébergement</label>
+                    <select>
+                        <option>Standard (Hôtel 3* / Riad)</option>
+                        <option>Confort (Hôtel 4*)</option>
+                        <option>Luxe (Hôtel 5* / Palais)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Demandes particulières (Allergies, guide spécifique, etc.)</label>
+                <textarea rows="4" placeholder="Dites-nous en plus sur vos besoins..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Envoyer ma demande de réservation</button>
+            <p class="form-note">Nous vous recontacterons dans les 24h pour confirmer les détails.</p>
+        </form>
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2026 Amuddu Moroccan Wonders. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
